@@ -12,7 +12,7 @@
 ~H
 # Command Line History (newest to oldest):
 :wq
-|2,0,1781272015,,"wq"
+|2,0,1781272619,,"wq"
 
 # Search String History (newest to oldest):
 
@@ -25,26 +25,44 @@
 # Registers:
 
 # File marks:
-'0  6  12  ~/deployment.yaml
-|4,48,6,12,1781272015,"~/deployment.yaml"
-'1  1  17  ~/app.py
-|4,49,1,17,1781271994,"~/app.py"
-'2  1  12  ~/deployment.yaml
-|4,50,1,12,1781271304,"~/deployment.yaml"
-'3  1  12  ~/deployment.yaml
-|4,51,1,12,1781271304,"~/deployment.yaml"
-'4  1  17  ~/app.py
-|4,52,1,17,1781271279,"~/app.py"
+'0  2  21  ~/app.py
+|4,48,2,21,1781272619,"~/app.py"
+'1  6  12  ~/deployment.yaml
+|4,49,6,12,1781272015,"~/deployment.yaml"
+'2  1  17  ~/app.py
+|4,50,1,17,1781271994,"~/app.py"
+'3  1  17  ~/app.py
+|4,51,1,17,1781271994,"~/app.py"
+'4  1  12  ~/deployment.yaml
+|4,52,1,12,1781271304,"~/deployment.yaml"
+'5  1  12  ~/deployment.yaml
+|4,53,1,12,1781271304,"~/deployment.yaml"
+'6  1  17  ~/app.py
+|4,54,1,17,1781271279,"~/app.py"
+'7  1  17  ~/app.py
+|4,55,1,17,1781271279,"~/app.py"
 
 # Jumplist (newest first):
+-'  2  21  ~/app.py
+|4,39,2,21,1781272619,"~/app.py"
+-'  1  17  ~/app.py
+|4,39,1,17,1781272593,"~/app.py"
 -'  6  12  ~/deployment.yaml
 |4,39,6,12,1781272015,"~/deployment.yaml"
+-'  6  12  ~/deployment.yaml
+|4,39,6,12,1781272015,"~/deployment.yaml"
+-'  1  0  ~/deployment.yaml
+|4,39,1,0,1781272002,"~/deployment.yaml"
 -'  1  0  ~/deployment.yaml
 |4,39,1,0,1781272002,"~/deployment.yaml"
 -'  1  17  ~/app.py
 |4,39,1,17,1781271994,"~/app.py"
 -'  1  17  ~/app.py
 |4,39,1,17,1781271994,"~/app.py"
+-'  1  12  ~/deployment.yaml
+|4,39,1,12,1781271304,"~/deployment.yaml"
+-'  1  12  ~/deployment.yaml
+|4,39,1,12,1781271304,"~/deployment.yaml"
 -'  1  12  ~/deployment.yaml
 |4,39,1,12,1781271304,"~/deployment.yaml"
 -'  1  12  ~/deployment.yaml
@@ -60,6 +78,14 @@
 
 # History of marks within files (newest to oldest):
 
+> ~/app.py
+	*	1781272616	0
+	"	2	21
+	^	2	22
+	.	2	21
+	+	1	18
+	+	2	21
+
 > ~/deployment.yaml
 	*	1781272014	0
 	"	6	12
@@ -67,10 +93,3 @@
 	.	6	12
 	+	11	12
 	+	6	12
-
-> ~/app.py
-	*	1781271991	0
-	"	1	17
-	^	1	18
-	.	1	17
-	+	1	17
